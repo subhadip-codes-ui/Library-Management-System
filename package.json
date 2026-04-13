@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix library-frontend run build",
+    "start": "node backend/server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix library-frontend run dev"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^0.577.0"
+  }
+}
